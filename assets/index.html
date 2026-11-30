@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./images/seedling-solid-full.svg">
+    <title> AY Agri Trade</title>
+    <link rel="stylesheet" href="./css/homepage.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+
+<body>
+    <main>
+        <header id="logo">
+
+            <div id="lo">
+                <i class="fa-solid fa-seedling"></i>
+                AY Agri Trade
+            </div>
+
+            <nav id="tag">
+                <a href="#info"><i class="fa-regular fa-house"></i> HOME</a>
+                <a href="#products">PRODUCTS</a>
+                <a href="./quality.html">HOW IT WORKS</a>
+                <a href="">EXPORTS</a>
+                <a href="#" onclick="openLogin(event)">LOGIN</a>
+            </nav>
+        </header>
+    
+
+    <div id="login">
+
+        <h1>Login Form</h1>
+
+        <button type="button" id="close" onclick="closeLogin()">X</button>
+
+        <form id="fo" novalidate>
+
+            <label>First Name</label>
+            <input type="text" id="name" placeholder="Enter first name">
+            <p id="result"></p>
+
+            <label>Last Name</label>
+            <input type="text" id="surname" placeholder="Enter last name">
+            <p id="res1"></p>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Enter email">
+            <p id="resEmail"></p>
+
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter password">
+            <p id="res2"></p>
+
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="Enter mobile number">
+            <p id="res3"></p>
+
+            <button type="submit" id="btn">Submit</button>
+
+        </form>
+
+    </div>
+    
+        <section id="info" style="padding-top: 20px;padding-bottom: 20px;">
+            <h2 id="hl1">FARM TO GLOBAL MARKET</h2>
+            <strong id="hl2">Connecting Farmers to the world</strong>
+            <br>
+            <br>
+            <strong id="hl3">Buy, Sell & Export</strong>
+            <span> From Farm to Global Markets Quality You Trust, Value You Deserve</span> <br> <br>
+            <button id="bt">Explore markets</button>
+            <button id="bt1">View Market Prices</button>
+            <div id="banner">
+                <!-- <img id="banimage" src="../images/banner.jpeg" alt=""> -->
+                <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                            class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                            aria-label="Slide 3"></button>
+                    </div>
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="./images/banner.jpeg" class="d-block w-100" alt="..." height="500px" width="100%"
+                                style="object-fit: fill; border-radius: 20px;">
+                        </div>
+                        <div class="carousel-item">
+                            <video src="./images/WhatsApp Video 2026-11-19 at 5.04.53 PM.mp4" autoplay muted loop
+                                height="500px" width="100%" style="object-fit: fill; border-radius: 20px;"></video>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="./images/banner3.jpeg" class="d-block w-100" alt="..." height="500px"
+                                width="100%" style="object-fit: fill; border-radius: 20px;">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <section id="products">
+            <h1 id="ph1">Explore Our Agricultural Products</h1>
+            <h3 id="ph3">Buy Quality Agricultural Products</h3>
+            <p id="php">Buy in bulk with confidence and enjoy reliable supply, excellent quality</p>
+            <div class="pdiv">
+                <div class="pitems">
+                    <img src="./images/mirchi.jpeg" alt="">
+                    <button onclick="showtypes('mirchi')">Mirchi</button>
+                </div>
+                <div class="pitems">
+                    <img src="./images/cotton.jpeg" alt="">
+                    <button onclick="showtypes('cotton')">Cotton</button>
+                </div>
+                <div class="pitems">
+                    <img src="./images/turmeric.jpeg" alt="">
+                    <button onclick="showtypes('turmeric')">Turmeric</button>
+                </div>
+                <div class="pitems">
+                    <img src="./images/corn.jpeg" alt="">
+                    <button onclick="showtypes('corn')">Corn</button>
+                </div>
+                <div class="pitems">
+                    <img src="./images/paddy.jpeg" alt="">
+                    <button onclick="showtypes('paddy')">Paddy</button>
+                </div>
+                <div class="pitems">
+                    <img src="./images/nuts.jpeg" alt="">
+                    <button onclick="showtypes('nuts')">Nuts</button>
+                </div>
+            </div>
+            <div id="productTypes"></div>
+            <div id="productTypes"></div>
+
+            <!-- Shopping Cart -->
+            <div id="cartSection">
+
+                <h4>My Shopping Cart</h4>
+
+                <strong id="cartCount">Cart Items: 0</strong>
+
+                <div id="cartProducts"></div>
+
+                <b id="grandTotal">Total Amount: ₹0</b> <br>
+
+                <button onclick="placeOrder()" id="orderBtn">
+                    Place Order
+                </button>
+
+            </div>
+        </section>
+        <!-- <section id="market">
+            <h1>View Market Prices</h1>
+            <h3>Know Your Crop Value Before You Sell</h3>
+            <p>From soil to sale—track every rupee your crop earns</p>
+            <div id="marketsearch">
+                <input type="text" id="search" placeholder="search crop name"><br>
+                <select id="state">
+                    <option value="">Select State</option>
+                    <option value="Telangana">Telangana</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                </select>
+                <select name="checkbox" id="places">
+                    <option value="select market">select market</option>
+                    <option value="">Warangal</option>
+                    <option value="">Guntur</option>
+                </select>
+                <button>search</button>
+            </div>
+            <div id="marketitems">
+
+            </div>
+
+        </section> -->
+
+        <section id="footer">
+            <b>Growing Trust, Connecting Farmers to Global Markets.</b> <br>
+            <p>We are committed to helping farmers connect with buyers through quality agricultural products, transparent pricing, and reliable trade opportunities.</p>
+        <div id="footerinfo">
+            <div class="footercontent">
+                <strong>Quick links</strong>
+                <p>Home</p> 
+                <p>Products</p>
+                <p>How It Works</p>
+                <p>Login</p><br>
+            </div>
+            <div class="footercontent">
+                <strong>Our Products</strong> 
+                <p>Mirchi</p>
+                <p>Cotton</p>
+                <p>Turmeric</p>
+                <p>Paddy</p>
+                <p>Corn</p>
+                <p>Nuts</p>
+            </div>
+            <div class="footercontent">
+                <strong>Our Services</strong>
+                <p>Farmer support</p>
+                <p>Product Quality</p>
+                <p>Market updates</p>
+            </div>
+            <div class="footercontent">
+                <strong>Contact us</strong>
+                <pre>ayagritrade19@gmail.com</pre>
+                <p>Telangana</p>
+            </div>
+        </div>
+        </section>
+    </main>
+
+    <script src="./js/product.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+body{
+    background-color: rgb(230, 238, 245);
+}
+#howitworks{
+    /* border: 2px solid; */
+    height: auto;
+    margin: auto;
+    width: 90%;
+    margin-top: 50px;
+    text-align: center;
+    border-radius: 20px;
+}
+#howitworks h1{
+    color: rgb(229, 51, 113);
+    font-size: 37px;
+}
+#quality{
+/* border: 2px solid; */
+height: auto;
+margin: auto;
+width: 90%;
+border-radius: 20px;
+margin-bottom: 20px;
+    background-color:rgb(220, 231, 241);
+}
+.card h2{
+    color:brown;
+    font-size: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.card p{
+    font-size: 20px;
+    font-family: cursive;
+}
