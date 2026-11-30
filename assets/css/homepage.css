@@ -347,3 +347,437 @@ border-radius: 10px;
     grid-template-columns: repeat(2,1fr);
     gap: 0px;
 }
+
+
+/* =========================================
+   AY AGRI TRADE - RESPONSIVE CSS
+========================================= */
+
+/* Common settings */
+* {
+    box-sizing: border-box;
+}
+
+img, video {
+    max-width: 100%;
+}
+
+/* =========================================
+   LAPTOP AND LARGE SCREENS
+========================================= */
+
+@media screen and (max-width: 1024px) {
+
+    #logo {
+        padding: 15px 25px;
+    }
+
+    #tag {
+        gap: 15px;
+    }
+
+    #tag a {
+        font-size: 14px;
+    }
+
+    #info {
+        padding: 20px;
+    }
+
+    #banner {
+        width: 100%;
+    }
+
+    .pdiv {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .pitems {
+        width: 30%;
+    }
+
+    .pitems img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+    }
+
+    #footerinfo {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .footercontent {
+        width: 40%;
+    }
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    #logo {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    #lo {
+        font-size: 25px;
+    }
+
+    #tag {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #tag a {
+        font-size: 13px;
+    }
+
+    #hl1 {
+        font-size: 30px;
+    }
+
+    #hl2 {
+        font-size: 20px;
+    }
+
+    #hl3 {
+        font-size: 18px;
+    }
+
+    #info span {
+        font-size: 15px;
+    }
+
+    #banner {
+        width: 100%;
+    }
+
+    #banner img,
+    #banner video {
+        height: 400px !important;
+        width: 100%;
+        object-fit: cover !important;
+    }
+
+    #ph1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    #ph3 {
+        font-size: 21px;
+    }
+
+    #php {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .pdiv {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .pitems {
+        width: 100%;
+    }
+
+    .pitems img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    .pitems button {
+        width: 100%;
+        padding: 12px;
+    }
+
+    #cartSection {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    #footer {
+        padding: 25px;
+    }
+
+    #footerinfo {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .footercontent {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   MOBILE PHONES
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    #logo {
+        width: 100%;
+        padding: 15px 10px;
+        gap: 15px;
+    }
+
+    #lo {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    #tag {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #tag a {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    /* Home section */
+
+    #info {
+        padding: 15px !important;
+        text-align: center;
+    }
+
+    #hl1 {
+        font-size: 25px;
+    }
+
+    #hl2 {
+        font-size: 18px;
+    }
+
+    #hl3 {
+        font-size: 17px;
+    }
+
+    #info span {
+        font-size: 14px;
+    }
+
+    #bt,
+    #bt1 {
+        width: 90%;
+        margin: 8px auto;
+        padding: 12px;
+    }
+
+    /* Banner images */
+
+    #banner {
+        width: 100%;
+        margin-top: 15px;
+    }
+
+    #banner img,
+    #banner video {
+        width: 100%;
+        height: 280px !important;
+        object-fit: cover !important;
+        border-radius: 12px !important;
+    }
+
+    /* Products section */
+
+    #products {
+        padding: 15px;
+    }
+
+    #ph1 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    #ph3 {
+        font-size: 19px;
+        text-align: center;
+    }
+
+    #php {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* Product images - increased size */
+
+    .pdiv {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .pitems {
+        width: 100%;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .pitems img {
+        width: 100%;
+        height: 210px;
+        object-fit: cover;
+        border-radius: 12px;
+        display: block;
+    }
+
+    .pitems button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 8px;
+        font-size: 15px;
+    }
+
+    /* Product types */
+
+    #productTypes {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    /* Shopping cart */
+
+    #cartSection {
+        width: 100%;
+        padding: 15px;
+        margin: 20px auto;
+    }
+
+    #cartProducts {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    #orderBtn {
+        width: 100%;
+        padding: 12px;
+    }
+
+    /* Footer */
+
+    #footer {
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    #footer > b {
+        font-size: 16px;
+    }
+
+    #footer > p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    #footerinfo {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px 12px;
+        text-align: left;
+    }
+
+    .footercontent {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footercontent strong {
+        font-size: 14px;
+    }
+
+    .footercontent p,
+    .footercontent pre {
+        font-size: 12px;
+        overflow-wrap: anywhere;
+        white-space: pre-wrap;
+    }
+
+    /* Login form */
+
+    #login {
+        width: 92%;
+        max-width: 400px;
+        padding: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    #login input {
+        width: 100%;
+    }
+
+    #btn {
+        width: 100%;
+    }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 350px) {
+
+    #lo {
+        font-size: 20px;
+    }
+
+    #tag {
+        gap: 6px;
+    }
+
+    #tag a {
+        font-size: 11px;
+    }
+
+    #hl1 {
+        font-size: 21px;
+    }
+
+    .pdiv {
+        gap: 10px;
+    }
+
+    .pitems img {
+        height: 170px;
+    }
+
+    .pitems button {
+        font-size: 13px;
+    }
+
+    #footerinfo {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
