@@ -2,80 +2,80 @@ let products = {
     mirchi: [{
         name: "3d wonder",
         price: 30000,
-        image: "./images/3d.webp"
+        image: "./assets/images/3d.webp"
     },
     {
         name: "341 mirchi",
         price: 24000,
-        image: "./images/341.webp"
+        image: "./assets/images/341.webp"
     },
     {
         name: "tomato mirchi",
         price: 38500,
-        image: "./images/tomato mirchi.webp"
+        image: "./assets/images/tomato mirchi.webp"
     }
     ],
     cotton: [{
         name: "A1 cotton",
         price: 9200,
-        image: "./images/a1 cotton.webp"
+        image: "./asssets/images/a1 cotton.webp"
     },
     {
         name: "A2 cotton",
         price: 7200,
-        image: "./images/a2 cotton.webp"
+        image: "./assets/images/a2 cotton.webp"
     },
     {
         name: "cotton seeds",
         price: 5100,
-        image: "./images/cotton-seeds.webp"
+        image: "./assets/images/cotton-seeds.webp"
     }
     ],
     turmeric: [{
         name: "dry turmeric",
         price: 12000,
-        image: "./images/dry turmeric.webp"
+        image: "./assets/images/dry turmeric.webp"
     },
     {
         name: "wet turmeric",
         price: 7000,
-        image: "./images/wet turmeric.webp"
+        image: "./assets/images/wet turmeric.webp"
     }],
     corn: [{
         name: "local",
         price: 2200,
-        image: "./images/local corn.webp"
+        image: "./assets/images/local corn.webp"
     }, {
         name: "hybrid seed",
         price: 3200,
-        image: "./images/hybrid corn.webp"
+        image: "./assets/images/hybrid corn.webp"
     },
     {
         name: "maize corn",
         price: 3900,
-        image: "./images/maize corn.webp"
+        image: "./assets/images/maize corn.webp"
     }],
     paddy: [{
         name: "1010 local",
         price: 2300,
-        image: "./images/local paddy.webp"
+        image: "./assets/images/local paddy.webp"
     }, {
         name: "999 seed",
         price: 2800,
-        image: "./images/999 seed.webp"
+        image: "./assets/images/999 seed.webp"
     }, {
         name: "basmati",
         price: 3300,
-        image: "./images/basmati seed.webp"
+        image: "./assets/images/basmati seed.webp"
     }],
     nuts: [{
         name: "dry nuts",
         price: 9200,
-        image: "./images/dry nuts.webp"
+        image: "./assets/images/dry nuts.webp"
     }, {
         name: "wet nuts",
         price: 5200,
-        image: "./images/wet nuts.webp"
+        image: "./assets/images/wet nuts.webp"
     }]
 }
 
